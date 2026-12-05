@@ -26,14 +26,14 @@
       display: flex;
       justify-content: center;
       padding: 28px 16px;
-      line-height: 1.5;
+      line-height: 1.55;
       min-height: 100vh;
       overflow-x: hidden;
     }
 
     .cv-container {
       width: 100%;
-      max-width: 920px;
+      max-width: 1060px;
       background-color: #ffffff;
       border-radius: 14px;
       box-shadow: 0 10px 28px rgba(158, 86, 110, 0.1);
@@ -43,9 +43,9 @@
       border: 1px solid #f2dbe2;
     }
 
-    /* CỘT BÊN TRÁI - HỒNG PASTEL NHẸ NHÀNG */
+    /* CỘT BÊN TRÁI - CHỮ TO VỪA, NHỎ HƠN CỘT PHẢI */
     .left-column {
-      width: 36%;
+      width: 35%;
       background-color: #f9dce4;
       padding: 28px 22px;
       color: #4a373e;
@@ -86,12 +86,12 @@
     }
 
     .left-title {
-      font-size: 13px;
+      font-size: 15px;
       font-weight: 700;
       color: #9e415c;
       text-transform: uppercase;
-      letter-spacing: 0.7px;
-      margin-bottom: 8px;
+      letter-spacing: 0.6px;
+      margin-bottom: 9px;
       padding-bottom: 4px;
       border-bottom: 2px solid #fff3c4;
       display: flex;
@@ -101,15 +101,16 @@
 
     .info-list {
       list-style: none;
-      font-size: 13px;
+      font-size: 14.5px;
       font-weight: 500;
+      line-height: 1.52;
       color: #4a373e;
     }
 
     .info-list li {
       position: relative;
-      padding-left: 14px;
-      margin-bottom: 6px;
+      padding-left: 16px;
+      margin-bottom: 7px;
       word-break: break-word;
     }
 
@@ -125,59 +126,61 @@
       margin-bottom: 0;
     }
 
-    /* CỘT BÊN PHẢI */
+    /* CỘT BÊN PHẢI - TÊN & NHÃN CỰC TO, NỘI DUNG TO HƠN CỘT TRÁI */
     .right-column {
-      width: 64%;
-      padding: 28px 32px;
+      width: 65%;
+      padding: 28px 34px;
       background-color: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
-      gap: 14px;
+      gap: 15px;
     }
 
     .header-block {
-      padding-bottom: 12px;
-      border-bottom: 2px solid #f7dce4;
+      padding-bottom: 14px;
+      border-bottom: 2.5px solid #f7dce4;
     }
 
     .header-name {
-      font-size: 26px;
+      font-size: 44px;
       font-weight: 700;
+      line-height: 1.08;
       color: #9e415c;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.3px;
       text-transform: uppercase;
     }
 
     .header-role {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      margin-top: 6px;
-      font-size: 13.5px;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 21px;
       font-weight: 700;
+      line-height: 1.25;
       color: #9e415c;
       background-color: #fdf0f4;
-      padding: 4px 12px;
-      border-radius: 7px;
-      border-left: 3.5px solid #c96482;
+      padding: 7px 16px;
+      border-radius: 8px;
+      border-left: 4.5px solid #c96482;
     }
 
     .right-section {
-      padding: 12px 15px;
+      padding: 13px 16px;
       border-radius: 10px;
       background-color: #fffcfd;
       border: 1px solid #f6e2e8;
     }
 
     .right-title {
-      font-size: 13.5px;
+      font-size: 17.5px;
       font-weight: 700;
       color: #9e415c;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 8px;
-      padding-bottom: 4px;
+      letter-spacing: 0.5px;
+      margin-bottom: 9px;
+      padding-bottom: 5px;
       border-bottom: 1.5px solid #f7dce4;
       display: flex;
       align-items: center;
@@ -186,15 +189,16 @@
 
     .detail-list {
       list-style: none;
-      font-size: 13.3px;
+      font-size: 16.5px;
       font-weight: 500;
+      line-height: 1.58;
       color: #3d373a;
     }
 
     .detail-list li {
       position: relative;
-      padding-left: 15px;
-      margin-bottom: 6px;
+      padding-left: 18px;
+      margin-bottom: 7px;
     }
 
     .detail-list li::before {
@@ -226,16 +230,33 @@
         padding: 24px 18px;
         border-bottom: 1.5px solid #f0c5d2;
       }
+      .left-title {
+        font-size: 14.5px;
+      }
+      .info-list {
+        font-size: 14px;
+      }
       .right-column {
         padding: 24px 18px;
-        gap: 12px;
+        gap: 13px;
       }
       .avatar-box {
         width: 250px;
         height: 250px;
       }
       .header-name {
-        font-size: 22px;
+        font-size: 30px;
+        line-height: 1.12;
+      }
+      .header-role {
+        font-size: 17px;
+        padding: 6px 14px;
+      }
+      .right-title {
+        font-size: 16px;
+      }
+      .detail-list {
+        font-size: 15px;
       }
     }
 
